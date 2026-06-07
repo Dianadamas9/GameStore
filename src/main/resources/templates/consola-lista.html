@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Lista Consolas</title>
+</head>
+
+<body>
+
+<h1>Consolas</h1>
+
+<a href="/consolas/nuevo">
+    Nueva Consola
+</a>
+
+<br><br>
+
+<table border="1">
+
+    <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Fabricante</th>
+        <th>Fecha</th>
+    </tr>
+
+    <tr th:each="c : ${consolas}">
+        <td th:text="${c.id}"></td>
+        <td th:text="${c.nombre}"></td>
+        <td th:text="${c.fabricante}"></td>
+        <td th:text="${c.fechaLanzamiento}"></td>
+    </tr>
+
+</table>
+
+</body>
+</html>

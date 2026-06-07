@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Nueva Consola</title>
+</head>
+
+<body>
+
+<h1>Nueva Consola</h1>
+
+<form th:action="@{/consolas/guardar}"
+      th:object="${consola}"
+      method="post">
+
+    Nombre:
+    <input type="text"
+           th:field="*{nombre}">
+    <br><br>
+
+    Fabricante:
+    <input type="text"
+           th:field="*{fabricante}">
+    <br><br>
+
+    Fecha:
+    <input type="date"
+           th:field="*{fechaLanzamiento}">
+    <br><br>
+
+    <button type="submit">
+        Guardar
+    </button>
+
+</form>
+
+</body>
+</html>
